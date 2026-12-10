@@ -1,6 +1,6 @@
 # Why don't giraffes faint when they bend down?
 
-A Why Guy Short. Target length is about 28 seconds (77 words at Shorts pace), in 9:16 vertical.
+A Why Guy Short. The rendered voiceover runs 23.6 seconds (77 words), in 9:16 vertical. Timings in the table come from that render, in `audio/`.
 
 **Why this topic:** "why animals don't…" Shorts do well on the channel. Woodpeckers got 3.3K views, and penguins and tigers each got over 1K. This one uses the same hook pattern: a familiar animal, an obvious danger and a surprising fix.
 
@@ -13,13 +13,13 @@ A Why Guy Short. Target length is about 28 seconds (77 words at Shorts pace), in
 
 The voiceover lines are also in `lines.txt` (one beat per line), which `generate_voiceover.py` reads.
 
-| # | Time (approx.) | Voiceover | B-roll (Higgsfield prompt, 9:16) | On-screen text |
+| # | Time | Voiceover | B-roll (Higgsfield prompt, 9:16) | On-screen text |
 |---|---|---|---|---|
-| 1 | 0–6s | A giraffe's brain sits six feet above its heart. So why doesn't it faint when it bends down to drink? | Low-angle shot of a giraffe at a savanna waterhole at golden hour. It splays its front legs and swings its long neck down to the water in one smooth motion. Cinematic, shallow depth of field. | WHY DON'T GIRAFFES FAINT? |
-| 2 | 6–12s | Its twenty-five pound heart pumps at double our blood pressure, just to get blood up that neck. | X-ray style cutaway of a giraffe standing tall: a large glowing red heart in the chest pumps bright red blood up a long artery inside the neck to the head. Dark background, medical-visualization look. | 25 lb heart · 2× our blood pressure |
-| 3 | 12–18s | Head goes down? Valves in its neck veins snap shut, so blood can't flood the brain. | Macro animation inside a glowing blood vessel: a row of one-way valve flaps snap closed one after another, stopping a rush of red blood cells. Clean 3D medical render, dramatic lighting. | One-way valves 🔒 |
-| 4 | 18–25s | And skin wrapped tight around its legs works like compression socks, so the pressure doesn't pool in its feet. | Slow vertical close-up pan down a giraffe's leg, patterned skin in sharp detail, then a quick match cut to a person pulling on a compression sock. Natural light. | Built-in compression socks |
-| 5 | 25–28s | Giraffes invented compression socks first. | Giraffe lifts its head from the waterhole and looks straight into the camera, water dripping from its mouth. Slight slow motion, golden hour. | Follow for more whys |
+| 1 | 0.0–5.6s | A giraffe's brain sits six feet above its heart. So why doesn't it faint when it bends down to drink? | Low-angle shot of a giraffe at a savanna waterhole at golden hour. It splays its front legs and swings its long neck down to the water in one smooth motion. Cinematic, shallow depth of field. | WHY DON'T GIRAFFES FAINT? |
+| 2 | 5.9–10.5s | Its twenty-five pound heart pumps at double our blood pressure, just to get blood up that neck. | X-ray style cutaway of a giraffe standing tall: a large glowing red heart in the chest pumps bright red blood up a long artery inside the neck to the head. Dark background, medical-visualization look. | 25 lb heart · 2× our blood pressure |
+| 3 | 10.8–15.4s | Head goes down? Valves in its neck veins snap shut, so blood can't flood the brain. | Macro animation inside a glowing blood vessel: a row of one-way valve flaps snap closed one after another, stopping a rush of red blood cells. Clean 3D medical render, dramatic lighting. | One-way valves 🔒 |
+| 4 | 15.7–21.0s | And skin wrapped tight around its legs works like compression socks, so the pressure doesn't pool in its feet. | Slow vertical close-up pan down a giraffe's leg, patterned skin in sharp detail, then a quick match cut to a person pulling on a compression sock. Natural light. | Built-in compression socks |
+| 5 | 21.2–23.6s | Giraffes invented compression socks first. | Giraffe lifts its head from the waterhole and looks straight into the camera, water dripping from its mouth. Slight slow motion, golden hour. | Follow for more whys |
 
 ## Fact check
 
@@ -34,7 +34,7 @@ Check these against a source you trust before posting, as you normally would.
 ## How to make it
 
 1. **Voice (OmniVoice):** follow the steps in [Generating the voiceover](#generating-the-voiceover) below. Each beat is written to `audio/beat1.wav` … `audio/beat5.wav`, and the full track to `audio/voiceover.wav`. The script prints each beat's start and end times.
-2. **B-roll (Higgsfield):** generate one 9:16 clip per row in the table, each about as long as its beat's audio. A 5-second clip covers each beat; trim beat 4 or extend it slightly.
+2. **B-roll (Higgsfield):** generate one 9:16 clip per row in the table, each about as long as its beat's audio. A 5-second clip covers each beat; trim beat 4 or extend it slightly, and trim beat 5 to about 2.5 seconds.
 3. **Edit:** put `voiceover.wav` on the timeline, line each clip up with its beat's times, then add the on-screen text and captions.
 
 ## Generating the voiceover
